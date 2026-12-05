@@ -6,4 +6,4 @@ joblib
 pdfplumber
 python-docx
 beautifulsoup4
-nltk
+nltk 
